@@ -1,0 +1,23 @@
+{
+  "name": "chatbot-server",
+  "version": "1.0.1",
+  "description": "AI Chatbot backend using Express and Groq (Llama-3 / Mixtral)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon --legacy-watch index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
